@@ -5,21 +5,21 @@
 class WeaviateCloud < Formula
   desc "Weaviate Cloud CLI — agent-first provisioning over the Weaviate Cloud API"
   homepage "https://weaviate.io"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.4/weaviate-cloud_0.1.4_darwin_amd64.tar.gz"
-      sha256 "69723755903052d713e2707d0e56e96d707b841020e929f54a2cff416053cf8e"
+      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.5/weaviate-cloud_0.1.5_darwin_amd64.tar.gz"
+      sha256 "9ec596c7c79519d7743fbe90762ebba6176993a0d8738b6b5fd9f1ce3acbc5dd"
 
       define_method(:install) do
         bin.install "wcloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.4/weaviate-cloud_0.1.4_darwin_arm64.tar.gz"
-      sha256 "c23aebc03c8e5c639d5da5749ddede2ca39966bf66b29e10086f9d167c51735f"
+      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.5/weaviate-cloud_0.1.5_darwin_arm64.tar.gz"
+      sha256 "bd56139364704d48a25b787c81f6a59e2b699522542cc49cf281734616731019"
 
       define_method(:install) do
         bin.install "wcloud"
@@ -29,15 +29,15 @@ class WeaviateCloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.4/weaviate-cloud_0.1.4_linux_amd64.tar.gz"
-      sha256 "83aabc2b742012172e23cebef524ec41a776e88e43ba55e5d4240fc822525724"
+      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.5/weaviate-cloud_0.1.5_linux_amd64.tar.gz"
+      sha256 "7c6178f7e7992b4555df72910dfcd268d0cfcad45c7678d8f28aa266fc38021d"
       define_method(:install) do
         bin.install "wcloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.4/weaviate-cloud_0.1.4_linux_arm64.tar.gz"
-      sha256 "540bce2c319c1d1c0450b02d2126d20fec689e5425d6b575d55c6a855d7dff7e"
+      url "https://github.com/weaviate/weaviate-cloud/releases/download/v0.1.5/weaviate-cloud_0.1.5_linux_arm64.tar.gz"
+      sha256 "b29e9af2c4fe2b8dafffffe47769380a1e96174ed3103e92237412c648087112"
       define_method(:install) do
         bin.install "wcloud"
       end
